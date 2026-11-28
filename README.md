@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # ai-referrer-report
 
@@ -25,6 +25,8 @@ The tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -205,6 +207,22 @@ The tool comes from the internal attribution rule used at
 only by its real, recorded source, and traffic without a referrer is never
 reassigned to AI by inference. It is generalized here for public use, with
 an open domain list instead of site-specific settings.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Tráfego de IA no GA4 com o canal AI Assistant](https://lucasferraz.com/blog/trafego-de-ia-no-ga4/) (article on lucasferraz.com): how to isolate AI traffic in GA4 with the AI Assistant channel or a custom channel, and the limits of a missing referrer.
+- [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (article on lucasferraz.com): how a cookie banner combined with CDN-cached HTML can break measurement, and the fix.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser): CLI that classifies server log hits by known AI bot (GPTBot, ClaudeBot, PerplexityBot and others).
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI that logs AI citation rounds and calculates share of voice per brand.
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Open, reproducible protocol to measure brand citation and recommendation across AI search surfaces.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Versioned list of AI crawlers (search and training) with a robots.txt checker.
 
 ## Contributing
 

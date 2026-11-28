@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # ai-referrer-report
 
@@ -23,6 +23,8 @@ na sua máquina, e nenhum dado é enviado para servidor nenhum.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -206,6 +208,22 @@ só pela origem real registrada, e tráfego sem referenciador nunca é
 remanejado para IA por inferência. Aqui ela está generalizada para uso
 público, com uma lista aberta de domínios no lugar de configurações de um
 site.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Tráfego de IA no GA4 com o canal AI Assistant](https://lucasferraz.com/blog/trafego-de-ia-no-ga4/) (artigo no lucasferraz.com): como isolar o tráfego de IA no GA4 com o canal AI Assistant ou um canal personalizado, e os limites do referrer ausente.
+- [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (artigo no lucasferraz.com): como o banner de cookies com o HTML em cache na CDN pode quebrar a medição, e a correção.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser): CLI que classifica os acessos do log do servidor por bot de IA conhecido (GPTBot, ClaudeBot, PerplexityBot e outros).
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Protocolo aberto e reproduzível para medir citação e recomendação de marca nas superfícies de busca com IA.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
 
 ## Como contribuir
 
