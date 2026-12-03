@@ -31,7 +31,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | ChatGPT, Perplexity, Gemini, Claude, Copilot, GA4 |
 | Limitações | O resultado é um piso, porque visitas de IA sem referenciador aparecem como diretas e não entram na conta |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
