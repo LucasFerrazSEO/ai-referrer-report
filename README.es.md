@@ -13,6 +13,8 @@ GA4, usando una lista abierta y versionada de dominios, y puede imprimir una
 regex lista para un grupo de canales personalizado de GA4. Funciona sin
 conexión en tu máquina y no envía ningún dato a ningún servidor.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime su informe en portugués de Brasil.
 
 ## Contenido

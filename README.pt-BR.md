@@ -13,6 +13,8 @@ que o GA4 registrou, com uma lista aberta e versionada de domínios, e gera
 a regex pronta para um grupo de canais personalizado do GA4. Roda offline
 na sua máquina, e nenhum dado é enviado para servidor nenhum.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

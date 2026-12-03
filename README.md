@@ -13,6 +13,8 @@ an open, versioned list of domains, and it can print a ready-made regex
 for a GA4 custom channel group. It runs offline on your machine, and no
 data is sent to any server.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese.
 
 ## Contents

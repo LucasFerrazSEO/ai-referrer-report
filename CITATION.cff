@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "ai-referrer-report"
+abstract: "GA4 AI traffic report: counts sessions and conversions from ChatGPT, Perplexity, Gemini, Claude and Copilot by real referrer and landing page, and prints a regex for a custom channel group. Offline CLI by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/ai-referrer-report"
+url: "https://lucasferraz.com/blog/trafego-de-ia-no-ga4/"
+keywords:
+  - ai-search
+  - ai-traffic
+  - chatgpt
+  - cli
+  - ga4
+  - generative-engine-optimization
+  - geo
+  - google-analytics-4
+  - perplexity
+  - python
+  - referral-traffic
+  - web-analytics
