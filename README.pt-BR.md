@@ -15,8 +15,28 @@ na sua máquina, e nenhum dado é enviado para servidor nenhum.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Relatório de tráfego de IA no GA4 em linha de comando (relatório de referenciadores de IA) |
+| Para quem é | Usuários do GA4 que precisam medir visitas e conversões vindas de assistentes de IA |
+| Problema que resolve | O GA4 agrupa a maior parte das visitas de assistentes de IA no canal genérico Referral, o que dificulta a contagem |
+| O que verifica | Classificação pela origem ou pelo referenciador registrado, sessões e conversões por plataforma de IA, páginas de destino com mais sessões, origens ambíguas, regex para grupo de canais personalizado do GA4 |
+| Entrada | CSV exportado do GA4 (relatório de aquisição de tráfego ou exploração) |
+| Saída | Relatório no terminal, CSV por plataforma (`--csv`), JSON completo (`--json`), regex para o GA4 (`--print-regex`) |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente e offline, nenhum dado enviado a servidor |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | ChatGPT, Perplexity, Gemini, Claude, Copilot, GA4 |
+| Limitações | O resultado é um piso, porque visitas de IA sem referenciador aparecem como diretas e não entram na conta |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

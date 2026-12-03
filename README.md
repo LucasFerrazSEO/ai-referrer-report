@@ -17,8 +17,28 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 The tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line GA4 AI traffic report (AI referrer report) |
+| Who it is for | GA4 users who need to measure visits and conversions from AI assistants |
+| Problem it solves | GA4 groups most AI assistant visits under the generic Referral channel, so they are hard to count |
+| What it checks | Classification by the recorded source or referrer, sessions and conversions per AI platform, top landing pages, ambiguous sources, regex for a GA4 custom channel group |
+| Input | CSV exported from GA4 (Traffic acquisition report or Exploration) |
+| Output | Terminal report, per-platform CSV (`--csv`), full JSON (`--json`), GA4 regex (`--print-regex`) |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally and offline, no data sent to any server |
+| Report language | Brazilian Portuguese |
+| Related surfaces | ChatGPT, Perplexity, Gemini, Claude, Copilot, GA4 |
+| Limitations | The result is a floor, since AI visits without a referrer appear as direct and are not counted |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)

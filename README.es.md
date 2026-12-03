@@ -17,8 +17,28 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 La herramienta imprime su informe en portugués de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Informe de tráfico de IA en GA4 en línea de comandos (informe de referentes de IA) |
+| Para quién es | Usuarios de GA4 que necesitan medir visitas y conversiones de asistentes de IA |
+| Problema que resuelve | GA4 agrupa la mayoría de las visitas de asistentes de IA en el canal genérico Referral, lo que dificulta contarlas |
+| Qué verifica | Clasificación por la fuente o el referente registrado, sesiones y conversiones por plataforma de IA, páginas de destino con más sesiones, fuentes ambiguas, regex para un grupo de canales personalizado de GA4 |
+| Entrada | CSV exportado de GA4 (informe de adquisición de tráfico o exploración) |
+| Salida | Informe en la terminal, CSV por plataforma (`--csv`), JSON completo (`--json`), regex para GA4 (`--print-regex`) |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente y sin conexión, ningún dato se envía a un servidor |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | ChatGPT, Perplexity, Gemini, Claude, Copilot, GA4 |
+| Limitaciones | El resultado es un piso, porque las visitas de IA sin referente aparecen como directas y no se cuentan |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
